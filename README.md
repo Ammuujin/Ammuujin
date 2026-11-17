@@ -22,7 +22,6 @@ I'm currently exploring these areas through literature study and small, controll
 | Project | Description |
 | --- | --- |
 | [**TOPIKTOI**](https://topiktoi.com) | An AI-assisted Korean-language learning platform for Mongolian students, including essay feedback and grading. |
-| **K-Start** | A retrieval-based assistant that helps international students find information about studying and living in Korea. |
 | [**Portfolio & demos**](https://amuujin-portfolio.web.app/tools) | Project write-ups and interactive examples in algorithms, programming-language interpretation, and quantitative finance. |
 
 ## Technical background
