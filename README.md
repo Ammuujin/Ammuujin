@@ -1,43 +1,27 @@
-# Hi, I'm Amuujin
+# Amuujin Erdenesaikhan
 
-**M.S. student in Artificial Intelligence at Korea University · SDML Lab**
-
-I'm a master's student in the College of Informatics at Korea University, working in the Stochastic Dynamics and Machine Learning (SDML) Lab under Professor Anh Tong. My background is in software engineering and financial engineering.
-
-I'm interested in reliable AI for scientific and quantitative computing: how language-model agents use computational tools, interpret numerical evidence, and make decisions when results are uncertain.
+I’m an AI master’s student in the **Stochastic Dynamics and Machine Learning (SDML) Lab at Korea University**, advised by Professor Anh Tong. I study how language models use tools and how to check the evidence behind their answers.
 
 [Portfolio](https://amuujin-portfolio.web.app/) · [LinkedIn](https://www.linkedin.com/in/amuujin/) · [Email](mailto:amuujine@gmail.com)
 
-## Research interests
-
-- **Reliable LLM agents:** numerical reasoning, tool use, and evaluation.
-- **Scientific and quantitative computing:** optimization, model calibration, and uncertainty.
-- **Machine learning:** efficient adaptation and behavior under distribution shift.
-- **AI in finance:** applications where numerical accuracy and reproducibility matter.
-
-I'm currently exploring these areas through literature study and small, controlled experiments. I value clear baselines, independent checks, and reproducible results.
-
 ## Selected projects
 
-| Project | Description |
-| --- | --- |
-| [**TOPIKTOI**](https://topiktoi.com) | An AI-assisted Korean-language learning platform for Mongolian students, including essay feedback and grading. |
-| [**Portfolio & demos**](https://amuujin-portfolio.web.app/tools) | Project write-ups and interactive examples in algorithms, programming-language interpretation, and quantitative finance. |
+### [Reading Korean financial statements with AI](https://amuujin-portfolio.web.app/projects/dart-financial-statements)
 
-## Technical background
+I compared Gemini’s answers with and without a calculator and table lookup on 12 questions from Samsung Electronics and SK hynix filings. Both approaches answered all 12 correctly and cited the right cells. The pilot was too small to establish an advantage for tool use.
 
-- **Languages:** Python, TypeScript, JavaScript, Java, C/C++.
-- **Application development:** React, Node.js, Firebase.
-- **Infrastructure:** AWS, Docker.
-- **Current study:** deep learning, optimization theory, and natural language processing.
+[**Run the Python example**](https://github.com/Ammuujin/Ammuujin/tree/main/examples/filing-check) · See how an answer can give the right operating margin while citing the wrong year. Runs offline on synthetic data.
 
-## Education
+### [TOPIKTOI](https://topiktoi.com/)
 
-- **Korea University** — M.S. in Artificial Intelligence, 2026–present.
-- **Ajou University** — B.S., double major in Software Engineering and Financial Engineering, graduated August 2026.
+I built and launched a Korean exam preparation platform for Mongolian learners. Students can submit a writing exercise, see how the score breaks down, and review corrections and a sample answer. I used TypeScript, React, Firebase, and the Gemini API.
 
-## Get in touch
+[Project overview in English](https://amuujin-portfolio.web.app/projects/profile-topiktoi)
 
-I'm interested in research discussions and collaboration on reliable AI, numerical computing, and practical machine-learning systems.
+### [Forecasting EUR/USD volatility](https://amuujin-portfolio.web.app/projects/fx-volatility)
 
-[LinkedIn](https://www.linkedin.com/in/amuujin/) · [amuujine@gmail.com](mailto:amuujine@gmail.com)
+I compared GARCH, an exponentially weighted moving average, and a trailing variance baseline. Each forecast uses only data available before that day. The interactive study lets you change the estimation window and see how the models compare.
+
+## Background
+
+I studied Software Engineering and Financial Engineering at Ajou University. I work primarily with Python and TypeScript, with experience in PyTorch, SQL, React, Node.js, Firebase, AWS, and Docker.

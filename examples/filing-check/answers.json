@@ -1,0 +1,22 @@
+{
+  "correct": {
+    "value": "12.50",
+    "unit": "%",
+    "cells": ["2024.operating_profit", "2024.revenue"]
+  },
+  "wrong year": {
+    "value": "12.50",
+    "unit": "%",
+    "cells": ["2023.operating_profit", "2023.revenue"]
+  },
+  "wrong unit": {
+    "value": "12.50",
+    "unit": "KRW",
+    "cells": ["2024.operating_profit", "2024.revenue"]
+  },
+  "wrong value": {
+    "value": "0.125",
+    "unit": "%",
+    "cells": ["2024.operating_profit", "2024.revenue"]
+  }
+}
